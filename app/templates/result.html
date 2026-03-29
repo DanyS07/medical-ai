@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body style="font-family: Arial; text-align:center;">
+
+    <h2>Analysis Result</h2>
+
+    <p><b>Probability:</b> {{ probability }}</p>
+    <p><b>Diagnosis:</b> {{ diagnosis }}</p>
+    <p><b>Interpretation:</b> {{ interpretation }}</p>
+    <p><b>Region:</b> {{ region }}</p>
+
+    <h3>Grad-CAM Output</h3>
+    <img src="/{{ gradcam_path }}" style="max-width:500px; border-radius:10px;"/>
+
+    <h3>SHAP Explanation</h3>
+    <img src="{{ shap_image }}" />
+
+    <br><br>
+    <a href="/">Upload Another Image</a>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+env/
+env1/
+data/
+outputs/
+__pycache__/
+*.pth
+*.pt
+*.log
+.vscode/
+.idea/

@@ -1,0 +1,15 @@
+torchvision
+
+opencv-python
+pillow
+
+fastapi
+uvicorn
+
+pandas
+scikit-learn
+
+grad-cam
+
+matplotlib
+numpy
