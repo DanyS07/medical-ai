@@ -1,6 +1,6 @@
 torchvision
 
-opencv-python
+opencv-python-headless
 pillow
 
 fastapi
