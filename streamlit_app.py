@@ -5,6 +5,9 @@ import tempfile
 from src.pipeline.xray_explain import XrayExplain
 from src.pipeline.skin_explain import SkinExplain
 
+import os
+os.system("pip uninstall -y opencv-python")
+
 
 # -------- LOAD MODELS --------
 xray_model = XrayExplain("outputs/models/best_model.pth")
